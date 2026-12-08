@@ -1,0 +1,50 @@
+{
+    "total_queries": 50,
+    "correct_queries": 50,
+    "incorrect_queries": 0,
+    "overall_accuracy_percent": 100.0,
+    "precision_at_1_percent": 100.0,
+    "retrieval_recall_percent": 100.0,
+    "citation_accuracy_percent": 100.0,
+    "fuzzy_confirmation_accuracy_percent": 100.0,
+    "average_latency_ms": 0.1202,
+    "minimum_latency_ms": 0.0005,
+    "maximum_latency_ms": 0.5278,
+    "category_metrics": {
+        "canonical": {
+            "total": 12,
+            "correct": 12,
+            "accuracy": 100.0
+        },
+        "alias": {
+            "total": 8,
+            "correct": 8,
+            "accuracy": 100.0
+        },
+        "natural_language": {
+            "total": 8,
+            "correct": 8,
+            "accuracy": 100.0
+        },
+        "typo": {
+            "total": 8,
+            "correct": 8,
+            "accuracy": 100.0
+        },
+        "ambiguous": {
+            "total": 6,
+            "correct": 6,
+            "accuracy": 100.0
+        },
+        "unsupported": {
+            "total": 6,
+            "correct": 6,
+            "accuracy": 100.0
+        },
+        "invalid": {
+            "total": 2,
+            "correct": 2,
+            "accuracy": 100.0
+        }
+    }
+}

@@ -1,0 +1,166 @@
+============================================================
+RETRIEVAL EDGE-CASE DIAGNOSTICS
+============================================================
+
+------------------------------------------------------------
+Case ID: D01
+Input: blood test
+Status: success
+Test: Complete Blood Count
+Score: 0.4221
+Method: tfidf_cosine
+Requires confirmation: True
+
+------------------------------------------------------------
+Case ID: D02
+Input: glucose test
+Status: success
+Test: Oral Glucose Tolerance Test
+Score: 0.6019
+Method: tfidf_cosine
+Requires confirmation: True
+
+------------------------------------------------------------
+Case ID: D03
+Input: vitamin test
+Status: success
+Test: Vitamin D Test
+Score: 0.8406
+Method: tfidf_cosine
+Requires confirmation: True
+
+------------------------------------------------------------
+Case ID: D04
+Input: profile
+Status: not_found
+Message: No sufficiently relevant laboratory test was found.
+Score: 0.3341
+
+------------------------------------------------------------
+Case ID: D05
+Input: LAB001
+Status: not_found
+Message: No sufficiently relevant laboratory test was found.
+Score: 0.1609
+
+------------------------------------------------------------
+Case ID: D06
+Input: Not CBC, I need lipid profile
+Status: ambiguous
+Candidates:
+ - Complete Blood Count
+ - Lipid Profile
+
+------------------------------------------------------------
+Case ID: D07
+Input: What is the weather today?
+Status: not_found
+Message: No sufficiently relevant laboratory test was found.
+Score: 0.1808
+
+------------------------------------------------------------
+Case ID: D08
+Input: Can you recommend a medicine?
+Status: not_found
+Message: No sufficiently relevant laboratory test was found.
+Score: 0.3149
+
+------------------------------------------------------------
+Case ID: D09
+Input: I have a headache
+Status: not_found
+Message: No sufficiently relevant laboratory test was found.
+Score: 0.2068
+
+------------------------------------------------------------
+Case ID: D10
+Input: Pregnancy test
+Status: not_found
+Message: No sufficiently relevant laboratory test was found.
+Score: 0.2747
+
+------------------------------------------------------------
+Case ID: D11
+Input: COVID test
+Status: not_found
+Message: No sufficiently relevant laboratory test was found.
+Score: 0.2702
+
+------------------------------------------------------------
+Case ID: D12
+Input: lipd profile tomorrow at 9 AM
+Status: success
+Test: Lipid Profile
+Score: 0.4168
+Method: tfidf_cosine
+Requires confirmation: True
+
+------------------------------------------------------------
+Case ID: D13
+Input: thryoid
+Status: success
+Test: Thyroid Function Test
+Score: 0.5658
+Method: tfidf_cosine
+Requires confirmation: True
+
+------------------------------------------------------------
+Case ID: D14
+Input: vitmin b12
+Status: success
+Test: Vitamin B12 Test
+Score: 1.0
+Method: exact_alias
+Requires confirmation: False
+
+------------------------------------------------------------
+Case ID: D15
+Input: kidny function
+Status: success
+Test: Kidney Function Test
+Score: 0.747
+Method: tfidf_cosine
+Requires confirmation: True
+
+------------------------------------------------------------
+Case ID: D16
+Input: What is CBC?
+Status: success
+Test: Complete Blood Count
+Score: 1.0
+Method: exact_alias
+Requires confirmation: False
+
+------------------------------------------------------------
+Case ID: D17
+Input: I do not want a CBC test
+Status: success
+Test: Complete Blood Count
+Score: 1.0
+Method: exact_alias
+Requires confirmation: False
+
+------------------------------------------------------------
+Case ID: D18
+Input: CBC CBC CBC
+Status: success
+Test: Complete Blood Count
+Score: 1.0
+Method: exact_alias
+Requires confirmation: False
+
+------------------------------------------------------------
+Case ID: D19
+Input: CBC and FBS and LFT
+Status: ambiguous
+Candidates:
+ - Complete Blood Count
+ - Fasting Blood Glucose
+ - Liver Function Test
+
+------------------------------------------------------------
+Case ID: D20
+Input: 123456789
+Status: not_found
+Message: No sufficiently relevant laboratory test was found.
+Score: 0.2428

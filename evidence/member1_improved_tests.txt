@@ -1,0 +1,51 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.2, pytest-9.2.0, pluggy-1.7.0 -- D:\Lab_Assistant_OG\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Lab_Assistant_OG
+plugins: anyio-4.16.0
+collecting ... collected 42 items
+
+tests/test_retriever.py::test_knowledge_base_loading PASSED              [  2%]
+tests/test_retriever.py::test_text_normalization PASSED                  [  4%]
+tests/test_retriever.py::test_exact_alias_matching PASSED                [  7%]
+tests/test_retriever.py::test_natural_language_query PASSED              [  9%]
+tests/test_retriever.py::test_typo_handling PASSED                       [ 11%]
+tests/test_retriever.py::test_ambiguous_query PASSED                     [ 14%]
+tests/test_retriever.py::test_unsupported_query PASSED                   [ 16%]
+tests/test_retriever.py::test_empty_input PASSED                         [ 19%]
+tests/test_retriever.py::test_invalid_input_type PASSED                  [ 21%]
+tests/test_retriever.py::test_source_citation PASSED                     [ 23%]
+tests/test_retriever.py::test_document_lookup PASSED                     [ 26%]
+tests/test_retriever.py::test_unknown_document_id PASSED                 [ 28%]
+tests/test_retriever.py::test_supported_tests PASSED                     [ 30%]
+tests/test_retriever.py::test_missing_knowledge_base PASSED              [ 33%]
+tests/test_retriever.py::test_word_boundary_matching PASSED              [ 35%]
+tests/test_retriever.py::test_whitespace_input PASSED                    [ 38%]
+tests/test_retriever.py::test_special_characters PASSED                  [ 40%]
+tests/test_retriever.py::test_case_insensitive_matching PASSED           [ 42%]
+tests/test_retriever.py::test_generic_blood_test PASSED                  [ 45%]
+tests/test_retriever.py::test_negation_and_correction PASSED             [ 47%]
+tests/test_retriever.py::test_unrelated_query PASSED                     [ 50%]
+tests/test_retriever.py::test_numeric_input PASSED                       [ 52%]
+tests/test_retriever.py::test_long_irrelevant_input PASSED               [ 54%]
+tests/test_retriever.py::test_direct_test_id_lookup PASSED               [ 57%]
+tests/test_retriever.py::test_duplicate_test_ids PASSED                  [ 59%]
+tests/test_retriever.py::test_negative_fasting_duration PASSED           [ 61%]
+tests/test_retriever.py::test_conflicting_aliases PASSED                 [ 64%]
+tests/test_retriever.py::test_missing_document_field PASSED              [ 66%]
+tests/test_retriever.py::test_inconsistent_fasting_protocol PASSED       [ 69%]
+tests/test_retriever.py::test_empty_knowledge_base PASSED                [ 71%]
+tests/test_retriever.py::test_invalid_similarity_threshold[-0.1] PASSED  [ 73%]
+tests/test_retriever.py::test_invalid_similarity_threshold[1.1] PASSED   [ 76%]
+tests/test_retriever.py::test_malformed_json PASSED                      [ 78%]
+tests/test_retriever.py::test_generic_glucose_test PASSED                [ 80%]
+tests/test_retriever.py::test_generic_vitamin_test PASSED                [ 83%]
+tests/test_retriever.py::test_direct_id_retrieval PASSED                 [ 85%]
+tests/test_retriever.py::test_lowercase_direct_id PASSED                 [ 88%]
+tests/test_retriever.py::test_generic_natural_language_request PASSED    [ 90%]
+tests/test_retriever.py::test_specific_vitamin_test PASSED               [ 92%]
+tests/test_retriever.py::test_typo_with_appointment_details PASSED       [ 95%]
+tests/test_retriever.py::test_generic_profile_request PASSED             [ 97%]
+tests/test_retriever.py::test_generic_lab_test PASSED                    [100%]
+
+============================= 42 passed in 1.99s ==============================

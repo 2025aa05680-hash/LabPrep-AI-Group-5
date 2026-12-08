@@ -1,0 +1,359 @@
+
+[
+    {
+        "id": "E01",
+        "category": "canonical",
+        "query": "Complete Blood Count",
+        "expected_status": "success",
+        "expected_test_id": "LAB001"
+    },
+    {
+        "id": "E02",
+        "category": "canonical",
+        "query": "Fasting Blood Glucose",
+        "expected_status": "success",
+        "expected_test_id": "LAB002"
+    },
+    {
+        "id": "E03",
+        "category": "canonical",
+        "query": "Glycated Hemoglobin",
+        "expected_status": "success",
+        "expected_test_id": "LAB003"
+    },
+    {
+        "id": "E04",
+        "category": "canonical",
+        "query": "Lipid Profile",
+        "expected_status": "success",
+        "expected_test_id": "LAB004"
+    },
+    {
+        "id": "E05",
+        "category": "canonical",
+        "query": "Thyroid Function Test",
+        "expected_status": "success",
+        "expected_test_id": "LAB005"
+    },
+    {
+        "id": "E06",
+        "category": "canonical",
+        "query": "Liver Function Test",
+        "expected_status": "success",
+        "expected_test_id": "LAB006"
+    },
+    {
+        "id": "E07",
+        "category": "canonical",
+        "query": "Kidney Function Test",
+        "expected_status": "success",
+        "expected_test_id": "LAB007"
+    },
+    {
+        "id": "E08",
+        "category": "canonical",
+        "query": "Vitamin D Test",
+        "expected_status": "success",
+        "expected_test_id": "LAB008"
+    },
+    {
+        "id": "E09",
+        "category": "canonical",
+        "query": "Vitamin B12 Test",
+        "expected_status": "success",
+        "expected_test_id": "LAB009"
+    },
+    {
+        "id": "E10",
+        "category": "canonical",
+        "query": "Urine Routine Examination",
+        "expected_status": "success",
+        "expected_test_id": "LAB010"
+    },
+    {
+        "id": "E11",
+        "category": "canonical",
+        "query": "Serum Iron Test",
+        "expected_status": "success",
+        "expected_test_id": "LAB011"
+    },
+    {
+        "id": "E12",
+        "category": "canonical",
+        "query": "Oral Glucose Tolerance Test",
+        "expected_status": "success",
+        "expected_test_id": "LAB012"
+    },
+    {
+        "id": "E13",
+        "category": "alias",
+        "query": "FBC",
+        "expected_status": "success",
+        "expected_test_id": "LAB001"
+    },
+    {
+        "id": "E14",
+        "category": "alias",
+        "query": "FBG",
+        "expected_status": "success",
+        "expected_test_id": "LAB002"
+    },
+    {
+        "id": "E15",
+        "category": "alias",
+        "query": "A1c",
+        "expected_status": "success",
+        "expected_test_id": "LAB003"
+    },
+    {
+        "id": "E16",
+        "category": "alias",
+        "query": "cholesterol panel",
+        "expected_status": "success",
+        "expected_test_id": "LAB004"
+    },
+    {
+        "id": "E17",
+        "category": "alias",
+        "query": "TFT",
+        "expected_status": "success",
+        "expected_test_id": "LAB005"
+    },
+    {
+        "id": "E18",
+        "category": "alias",
+        "query": "RFT",
+        "expected_status": "success",
+        "expected_test_id": "LAB007"
+    },
+    {
+        "id": "E19",
+        "category": "alias",
+        "query": "cobalamin",
+        "expected_status": "success",
+        "expected_test_id": "LAB009"
+    },
+    {
+        "id": "E20",
+        "category": "alias",
+        "query": "urinalysis",
+        "expected_status": "success",
+        "expected_test_id": "LAB010"
+    },
+    {
+        "id": "E21",
+        "category": "natural_language",
+        "query": "My doctor has requested a hemogram",
+        "expected_status": "success",
+        "expected_test_id": "LAB001"
+    },
+    {
+        "id": "E22",
+        "category": "natural_language",
+        "query": "I am scheduled for a fasting glucose test next Monday",
+        "expected_status": "success",
+        "expected_test_id": "LAB002"
+    },
+    {
+        "id": "E23",
+        "category": "natural_language",
+        "query": "How should I prepare for my HbA1c appointment?",
+        "expected_status": "success",
+        "expected_test_id": "LAB003"
+    },
+    {
+        "id": "E24",
+        "category": "natural_language",
+        "query": "My cholesterol test is on Friday morning",
+        "expected_status": "success",
+        "expected_test_id": "LAB004"
+    },
+    {
+        "id": "E25",
+        "category": "natural_language",
+        "query": "I have been asked to get a liver panel",
+        "expected_status": "success",
+        "expected_test_id": "LAB006"
+    },
+    {
+        "id": "E26",
+        "category": "natural_language",
+        "query": "Please provide preparation details for my renal function test",
+        "expected_status": "success",
+        "expected_test_id": "LAB007"
+    },
+    {
+        "id": "E27",
+        "category": "natural_language",
+        "query": "I have a 25 hydroxy vitamin D appointment",
+        "expected_status": "success",
+        "expected_test_id": "LAB008"
+    },
+    {
+        "id": "E28",
+        "category": "natural_language",
+        "query": "What are the instructions for a serum iron test?",
+        "expected_status": "success",
+        "expected_test_id": "LAB011"
+    },
+    {
+        "id": "E29",
+        "category": "typo",
+        "query": "complet blod count",
+        "expected_status": "success",
+        "expected_test_id": "LAB001"
+    },
+    {
+        "id": "E30",
+        "category": "typo",
+        "query": "fastng glucse",
+        "expected_status": "success",
+        "expected_test_id": "LAB002"
+    },
+    {
+        "id": "E31",
+        "category": "typo",
+        "query": "glycated hemglobin",
+        "expected_status": "success",
+        "expected_test_id": "LAB003"
+    },
+    {
+        "id": "E32",
+        "category": "typo",
+        "query": "lipidd profle",
+        "expected_status": "success",
+        "expected_test_id": "LAB004"
+    },
+    {
+        "id": "E33",
+        "category": "typo",
+        "query": "thyrod functon",
+        "expected_status": "success",
+        "expected_test_id": "LAB005"
+    },
+    {
+        "id": "E34",
+        "category": "typo",
+        "query": "lver functon tst",
+        "expected_status": "success",
+        "expected_test_id": "LAB006"
+    },
+    {
+        "id": "E35",
+        "category": "typo",
+        "query": "kidny functon tst",
+        "expected_status": "success",
+        "expected_test_id": "LAB007"
+    },
+    {
+        "id": "E36",
+        "category": "typo",
+        "query": "urine routne examinaton",
+        "expected_status": "success",
+        "expected_test_id": "LAB010"
+    },
+    {
+        "id": "E37",
+        "category": "ambiguous",
+        "query": "CBC and thyroid profile",
+        "expected_status": "ambiguous",
+        "expected_test_id": null,
+        "expected_candidates": ["LAB001", "LAB005"]
+    },
+    {
+        "id": "E38",
+        "category": "ambiguous",
+        "query": "LFT and KFT",
+        "expected_status": "ambiguous",
+        "expected_test_id": null,
+        "expected_candidates": ["LAB006", "LAB007"]
+    },
+    {
+        "id": "E39",
+        "category": "ambiguous",
+        "query": "Vitamin D and Vitamin B12",
+        "expected_status": "ambiguous",
+        "expected_test_id": null,
+        "expected_candidates": ["LAB008", "LAB009"]
+    },
+    {
+        "id": "E40",
+        "category": "ambiguous",
+        "query": "I want a sugar test",
+        "expected_status": "ambiguous",
+        "expected_test_id": null,
+        "expected_candidates": ["LAB002", "LAB003", "LAB012"]
+    },
+    {
+        "id": "E41",
+        "category": "ambiguous",
+        "query": "I need a vitamin level",
+        "expected_status": "ambiguous",
+        "expected_test_id": null,
+        "expected_candidates": ["LAB008", "LAB009"]
+    },
+    {
+        "id": "E42",
+        "category": "ambiguous",
+        "query": "I have a function test",
+        "expected_status": "ambiguous",
+        "expected_test_id": null,
+        "expected_candidates": ["LAB005", "LAB006", "LAB007"]
+    },
+    {
+        "id": "E43",
+        "category": "unsupported",
+        "query": "Chest X-ray",
+        "expected_status": "not_found",
+        "expected_test_id": null
+    },
+    {
+        "id": "E44",
+        "category": "unsupported",
+        "query": "Dengue antibody test",
+        "expected_status": "not_found",
+        "expected_test_id": null
+    },
+    {
+        "id": "E45",
+        "category": "unsupported",
+        "query": "Malaria parasite test",
+        "expected_status": "not_found",
+        "expected_test_id": null
+    },
+    {
+        "id": "E46",
+        "category": "unsupported",
+        "query": "ECG",
+        "expected_status": "not_found",
+        "expected_test_id": null
+    },
+    {
+        "id": "E47",
+        "category": "unsupported",
+        "query": "Tell me a joke",
+        "expected_status": "not_found",
+        "expected_test_id": null
+    },
+    {
+        "id": "E48",
+        "category": "unsupported",
+        "query": "Can you book a flight for me?",
+        "expected_status": "not_found",
+        "expected_test_id": null
+    },
+    {
+        "id": "E49",
+        "category": "invalid",
+        "query": "    ",
+        "expected_status": "invalid_input",
+        "expected_test_id": null
+    },
+    {
+        "id": "E50",
+        "category": "invalid",
+        "query": "@#$%^&*",
+        "expected_status": "invalid_input",
+        "expected_test_id": null
+    }
+]

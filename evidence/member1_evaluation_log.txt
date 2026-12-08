@@ -1,0 +1,87 @@
+===========================================================================
+LABORATORY RETRIEVAL PERFORMANCE EVALUATION
+===========================================================================
+Total evaluation queries: 50
+E01 | canonical          | PASS | Complete Blood Count
+E02 | canonical          | PASS | Fasting Blood Glucose
+E03 | canonical          | PASS | Glycated Hemoglobin
+E04 | canonical          | PASS | Lipid Profile
+E05 | canonical          | PASS | Thyroid Function Test
+E06 | canonical          | PASS | Liver Function Test
+E07 | canonical          | PASS | Kidney Function Test
+E08 | canonical          | PASS | Vitamin D Test
+E09 | canonical          | PASS | Vitamin B12 Test
+E10 | canonical          | PASS | Urine Routine Examination
+E11 | canonical          | PASS | Serum Iron Test
+E12 | canonical          | PASS | Oral Glucose Tolerance Test
+E13 | alias              | PASS | FBC
+E14 | alias              | PASS | FBG
+E15 | alias              | PASS | A1c
+E16 | alias              | PASS | cholesterol panel
+E17 | alias              | PASS | TFT
+E18 | alias              | PASS | RFT
+E19 | alias              | PASS | cobalamin
+E20 | alias              | PASS | urinalysis
+E21 | natural_language   | PASS | My doctor has requested a hemogram
+E22 | natural_language   | PASS | I am scheduled for a fasting glucose test next Monday
+E23 | natural_language   | PASS | How should I prepare for my HbA1c appointment?
+E24 | natural_language   | PASS | My cholesterol test is on Friday morning
+E25 | natural_language   | PASS | I have been asked to get a liver panel
+E26 | natural_language   | PASS | Please provide preparation details for my renal function test
+E27 | natural_language   | PASS | I have a 25 hydroxy vitamin D appointment
+E28 | natural_language   | PASS | What are the instructions for a serum iron test?
+E29 | typo               | PASS | complet blod count
+E30 | typo               | PASS | fastng glucse
+E31 | typo               | PASS | glycated hemglobin
+E32 | typo               | PASS | lipidd profle
+E33 | typo               | PASS | thyrod functon
+E34 | typo               | PASS | lver functon tst
+E35 | typo               | PASS | kidny functon tst
+E36 | typo               | PASS | urine routne examinaton
+E37 | ambiguous          | PASS | CBC and thyroid profile
+E38 | ambiguous          | PASS | LFT and KFT
+E39 | ambiguous          | PASS | Vitamin D and Vitamin B12
+E40 | ambiguous          | PASS | I want a sugar test
+E41 | ambiguous          | PASS | I need a vitamin level
+E42 | ambiguous          | PASS | I have a function test
+E43 | unsupported        | PASS | Chest X-ray
+E44 | unsupported        | PASS | Dengue antibody test
+E45 | unsupported        | PASS | Malaria parasite test
+E46 | unsupported        | PASS | ECG
+E47 | unsupported        | PASS | Tell me a joke
+E48 | unsupported        | PASS | Can you book a flight for me?
+E49 | invalid            | PASS |
+E50 | invalid            | PASS | @#$%^&*
+
+===========================================================================
+OVERALL EVALUATION METRICS
+===========================================================================
+total_queries: 50
+correct_queries: 50
+incorrect_queries: 0
+overall_accuracy_percent: 100.0
+precision_at_1_percent: 100.0
+retrieval_recall_percent: 100.0
+citation_accuracy_percent: 100.0
+fuzzy_confirmation_accuracy_percent: 100.0
+average_latency_ms: 0.408
+minimum_latency_ms: 0.0011
+maximum_latency_ms: 2.0996
+
+===========================================================================
+CATEGORY-WISE PERFORMANCE
+===========================================================================
+canonical           : 12/12 (100.0%)
+alias               : 8/8 (100.0%)
+natural_language    : 8/8 (100.0%)
+typo                : 8/8 (100.0%)
+ambiguous           : 6/6 (100.0%)
+unsupported         : 6/6 (100.0%)
+invalid             : 2/2 (100.0%)
+
+===========================================================================
+FAILED EVALUATION CASES
+===========================================================================
+No failed evaluation cases.
+
+Evaluation results saved successfully.

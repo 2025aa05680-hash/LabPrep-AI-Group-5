@@ -1,0 +1,219 @@
+
+{
+    "guide_name": "Mock Laboratory Preparation Guide",
+    "version": "1.0",
+    "disclaimer": "Synthetic data for academic demonstration only. Not intended for actual medical use.",
+    "tests": [
+        {
+            "test_id": "LAB001",
+            "test_name": "Complete Blood Count",
+            "aliases": ["CBC", "complete blood count", "full blood count", "FBC", "hemogram"],
+            "description": "Measures different components of blood.",
+            "sample_type": "Blood",
+            "fasting_required": false,
+            "fasting_hours": 0,
+            "preparation_instructions": [
+                "No fasting is required under this mock protocol.",
+                "Maintain normal hydration.",
+                "Carry the laboratory test requisition."
+            ],
+            "precautions": [
+                "Inform laboratory staff about current medications."
+            ],
+            "section": "LAB001"
+        },
+        {
+            "test_id": "LAB002",
+            "test_name": "Fasting Blood Glucose",
+            "aliases": ["FBG", "FBS", "fasting blood sugar", "fasting glucose", "fasting sugar"],
+            "description": "Measures blood glucose after a fasting period.",
+            "sample_type": "Blood",
+            "fasting_required": true,
+            "fasting_hours": 8,
+            "preparation_instructions": [
+                "Follow the simulated 8-hour fasting period.",
+                "Plain water is permitted in this mock protocol.",
+                "Avoid caloric beverages during the simulated fasting period."
+            ],
+            "precautions": [
+                "Confirm medication instructions with the laboratory.",
+                "Do not independently discontinue prescribed medication."
+            ],
+            "section": "LAB002"
+        },
+        {
+            "test_id": "LAB003",
+            "test_name": "Glycated Hemoglobin",
+            "aliases": ["HbA1c", "A1c", "hemoglobin A1c", "glycated hemoglobin"],
+            "description": "Reflects average blood glucose over an extended period.",
+            "sample_type": "Blood",
+            "fasting_required": false,
+            "fasting_hours": 0,
+            "preparation_instructions": [
+                "No fasting is required under this mock protocol.",
+                "Carry relevant previous test reports."
+            ],
+            "precautions": [
+                "Inform laboratory staff about relevant medical conditions."
+            ],
+            "section": "LAB003"
+        },
+        {
+            "test_id": "LAB004",
+            "test_name": "Lipid Profile",
+            "aliases": ["lipid profile", "lipid panel", "cholesterol test", "cholesterol panel", "lipid test"],
+            "description": "Measures cholesterol and triglyceride levels.",
+            "sample_type": "Blood",
+            "fasting_required": true,
+            "fasting_hours": 12,
+            "preparation_instructions": [
+                "Follow the simulated 12-hour fasting period.",
+                "Plain water is permitted in this mock protocol.",
+                "Follow the laboratory's appointment instructions."
+            ],
+            "precautions": [
+                "Actual fasting requirements may differ between laboratories."
+            ],
+            "section": "LAB004"
+        },
+        {
+            "test_id": "LAB005",
+            "test_name": "Thyroid Function Test",
+            "aliases": ["TFT", "TSH", "thyroid test", "thyroid profile", "thyroid panel", "thyroid function test"],
+            "description": "Evaluates thyroid-related hormone levels.",
+            "sample_type": "Blood",
+            "fasting_required": false,
+            "fasting_hours": 0,
+            "preparation_instructions": [
+                "No fasting is required under this mock protocol.",
+                "Carry previous thyroid test reports if available."
+            ],
+            "precautions": [
+                "Confirm medication and supplement timing with the laboratory."
+            ],
+            "section": "LAB005"
+        },
+        {
+            "test_id": "LAB006",
+            "test_name": "Liver Function Test",
+            "aliases": ["LFT", "liver test", "liver profile", "liver panel", "liver function test"],
+            "description": "Measures selected liver enzymes and proteins.",
+            "sample_type": "Blood",
+            "fasting_required": true,
+            "fasting_hours": 8,
+            "preparation_instructions": [
+                "Follow the simulated 8-hour fasting period.",
+                "Maintain hydration according to the mock laboratory protocol."
+            ],
+            "precautions": [
+                "Actual preparation requirements depend on the requested test panel."
+            ],
+            "section": "LAB006"
+        },
+        {
+            "test_id": "LAB007",
+            "test_name": "Kidney Function Test",
+            "aliases": ["KFT", "RFT", "kidney test", "renal function test", "kidney profile", "kidney function test"],
+            "description": "Evaluates selected markers of kidney function.",
+            "sample_type": "Blood",
+            "fasting_required": false,
+            "fasting_hours": 0,
+            "preparation_instructions": [
+                "No fasting is required under this mock protocol.",
+                "Follow the laboratory's hydration instructions."
+            ],
+            "precautions": [
+                "Confirm any special preparation requirements with the laboratory."
+            ],
+            "section": "LAB007"
+        },
+        {
+            "test_id": "LAB008",
+            "test_name": "Vitamin D Test",
+            "aliases": ["vitamin D", "vit D", "vitamin D test", "25 OH vitamin D", "25 hydroxy vitamin D"],
+            "description": "Measures vitamin D concentration in blood.",
+            "sample_type": "Blood",
+            "fasting_required": false,
+            "fasting_hours": 0,
+            "preparation_instructions": [
+                "No fasting is required under this mock protocol.",
+                "Carry the laboratory test requisition."
+            ],
+            "precautions": [
+                "Inform laboratory staff about vitamin supplements."
+            ],
+            "section": "LAB008"
+        },
+        {
+            "test_id": "LAB009",
+            "test_name": "Vitamin B12 Test",
+            "aliases": ["vitamin B12", "B12", "vit B12", "cobalamin", "vitamin B12 test"],
+            "description": "Measures vitamin B12 concentration in blood.",
+            "sample_type": "Blood",
+            "fasting_required": true,
+            "fasting_hours": 8,
+            "preparation_instructions": [
+                "Follow the simulated 8-hour fasting period.",
+                "Carry relevant previous test reports."
+            ],
+            "precautions": [
+                "Confirm supplement-related instructions with the laboratory."
+            ],
+            "section": "LAB009"
+        },
+        {
+            "test_id": "LAB010",
+            "test_name": "Urine Routine Examination",
+            "aliases": ["urine test", "urinalysis", "urine routine", "urine examination", "urine routine examination"],
+            "description": "Evaluates selected physical and chemical properties of urine.",
+            "sample_type": "Urine",
+            "fasting_required": false,
+            "fasting_hours": 0,
+            "preparation_instructions": [
+                "No fasting is required under this mock protocol.",
+                "Use the sample container provided by the laboratory.",
+                "Follow the laboratory's sample collection instructions."
+            ],
+            "precautions": [
+                "Avoid contamination of the sample container."
+            ],
+            "section": "LAB010"
+        },
+        {
+            "test_id": "LAB011",
+            "test_name": "Serum Iron Test",
+            "aliases": ["serum iron", "iron test", "serum iron test", "blood iron"],
+            "description": "Measures circulating iron concentration.",
+            "sample_type": "Blood",
+            "fasting_required": true,
+            "fasting_hours": 8,
+            "preparation_instructions": [
+                "Follow the simulated 8-hour fasting period.",
+                "Attend the confirmed appointment."
+            ],
+            "precautions": [
+                "Confirm iron supplement instructions with the laboratory."
+            ],
+            "section": "LAB011"
+        },
+        {
+            "test_id": "LAB012",
+            "test_name": "Oral Glucose Tolerance Test",
+            "aliases": ["OGTT", "GTT", "glucose tolerance test", "oral glucose tolerance test"],
+            "description": "Evaluates glucose response over a defined testing period.",
+            "sample_type": "Blood",
+            "fasting_required": true,
+            "fasting_hours": 8,
+            "preparation_instructions": [
+                "Follow the simulated 8-hour fasting period.",
+                "Allow additional time for the mock testing procedure.",
+                "Follow instructions provided by laboratory staff."
+            ],
+            "precautions": [
+                "Actual testing procedures must be confirmed with the laboratory.",
+                "Do not independently change prescribed medication."
+            ],
+            "section": "LAB012"
+        }
+    ]
+}
