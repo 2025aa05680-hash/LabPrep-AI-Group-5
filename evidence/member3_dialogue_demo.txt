@@ -1,0 +1,83 @@
+
+USER: Hello
+ASSISTANT: Which laboratory test are you preparing for?
+ACTION: ask_test
+
+USER: Lipid profile
+ASSISTANT: What is your appointment date?
+ACTION: ask_date
+
+USER: Tomorrow
+ASSISTANT: What is your appointment time?
+ACTION: ask_time
+
+USER: 9 AM
+ASSISTANT: Please confirm your appointment: Lipid Profile on 2026-12-09 at 09:00 IST. Is this correct?
+ACTION: confirm_appointment
+
+USER: Actually change it to 10 AM
+ASSISTANT: Please confirm your appointment: Lipid Profile on 2026-12-09 at 10:00 IST. Is this correct?
+ACTION: confirm_appointment
+
+USER: Yes
+ASSISTANT: Appointment confirmed. Your mock laboratory preparation instructions are ready.
+ACTION: provide_preparation
+{
+    "test_id": "LAB004",
+    "test_name": "Lipid Profile",
+    "appointment_datetime": "2026-12-09T10:00:00+05:30",
+    "sample_type": "Blood",
+    "fasting_required": true,
+    "fasting_hours": 12,
+    "fasting_start": "2026-12-08T22:00:00+05:30",
+    "preparation_instructions": [
+        "Follow the simulated 12-hour fasting period.",
+        "Plain water is permitted in this mock protocol.",
+        "Follow the laboratory's appointment instructions."
+    ],
+    "precautions": [
+        "Actual fasting requirements may differ between laboratories."
+    ],
+    "citation": "Mock Laboratory Preparation Guide v1.0, Section LAB004",
+    "disclaimer": "Synthetic data for academic demonstration only. Not intended for actual medical use."
+}
+
+USER: Can I drink water before the test?
+ASSISTANT: Here is the relevant preparation information from the mock laboratory guide.
+ACTION: answer_follow_up
+{
+    "test_id": "LAB004",
+    "test_name": "Lipid Profile",
+    "appointment_datetime": "2026-12-09T10:00:00+05:30",
+    "sample_type": "Blood",
+    "fasting_required": true,
+    "fasting_hours": 12,
+    "fasting_start": "2026-12-08T22:00:00+05:30",
+    "preparation_instructions": [
+        "Follow the simulated 12-hour fasting period.",
+        "Plain water is permitted in this mock protocol.",
+        "Follow the laboratory's appointment instructions."
+    ],
+    "precautions": [
+        "Actual fasting requirements may differ between laboratories."
+    ],
+    "citation": "Mock Laboratory Preparation Guide v1.0, Section LAB004",
+    "disclaimer": "Synthetic data for academic demonstration only. Not intended for actual medical use.",
+    "requested_topic": "water"
+}
+
+PERSISTED STATE:
+{
+    "session_id": "demo_session",
+    "state": "completed",
+    "test_id": "LAB004",
+    "test_name": "Lipid Profile",
+    "appointment_date": "2026-12-09",
+    "appointment_time": "10:00",
+    "test_confirmed": true,
+    "appointment_confirmed": true
+}
+
+Stored messages: 14
+
+DIALOGUE AND PERSISTENCE CHECK PASSED

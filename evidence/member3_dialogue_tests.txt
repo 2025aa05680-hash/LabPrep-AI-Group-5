@@ -1,0 +1,29 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\bhard\LabPrep-AI-Group-5\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\bhard\LabPrep-AI-Group-5
+plugins: anyio-4.16.0
+collecting ... collected 20 items
+
+tests/test_dialogue_manager.py::test_greeting PASSED                     [  5%]
+tests/test_dialogue_manager.py::test_slot_filling PASSED                 [ 10%]
+tests/test_dialogue_manager.py::test_complete_details PASSED             [ 15%]
+tests/test_dialogue_manager.py::test_confirmation PASSED                 [ 20%]
+tests/test_dialogue_manager.py::test_fasting_calculation PASSED          [ 25%]
+tests/test_dialogue_manager.py::test_non_fasting PASSED                  [ 30%]
+tests/test_dialogue_manager.py::test_time_correction PASSED              [ 35%]
+tests/test_dialogue_manager.py::test_date_correction PASSED              [ 40%]
+tests/test_dialogue_manager.py::test_test_correction PASSED              [ 45%]
+tests/test_dialogue_manager.py::test_invalid_date PASSED                 [ 50%]
+tests/test_dialogue_manager.py::test_invalid_time PASSED                 [ 55%]
+tests/test_dialogue_manager.py::test_past_appointment PASSED             [ 60%]
+tests/test_dialogue_manager.py::test_ambiguous_test PASSED               [ 65%]
+tests/test_dialogue_manager.py::test_fuzzy_confirmation PASSED           [ 70%]
+tests/test_dialogue_manager.py::test_follow_up PASSED                    [ 75%]
+tests/test_dialogue_manager.py::test_restart PASSED                      [ 80%]
+tests/test_dialogue_manager.py::test_out_of_scope PASSED                 [ 85%]
+tests/test_dialogue_manager.py::test_persistence PASSED                  [ 90%]
+tests/test_dialogue_manager.py::test_session_isolation PASSED            [ 95%]
+tests/test_dialogue_manager.py::test_history PASSED                      [100%]
+
+============================= 20 passed in 11.83s =============================
