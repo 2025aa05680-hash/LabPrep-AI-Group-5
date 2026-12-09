@@ -1,0 +1,22 @@
+{
+    "mode": "offline",
+    "total_cases": 30,
+    "execution_success_percent": 100.0,
+    "intent_accuracy_percent": 100.0,
+    "entity_exact_match_percent": 100.0,
+    "overall_exact_match_percent": 100.0,
+    "entity_precision_percent": 100.0,
+    "entity_recall_percent": 100.0,
+    "entity_f1_percent": 100.0,
+    "entity_true_positives": 43,
+    "entity_false_positives": 0,
+    "entity_false_negatives": 0,
+    "average_latency_ms": 4.9159,
+    "median_latency_ms": 2.2667,
+    "llm_source_count": 0,
+    "rule_based_source_count": 30,
+    "fallback_rate_percent": 0.0,
+    "reported_total_tokens": 0,
+    "requests_with_reported_token_usage": 0,
+    "failed_case_ids": []
+}
