@@ -468,6 +468,37 @@ class DateValidator:
             expression.lower().strip().split()
         )
 
+        # Expand abbreviated month names.
+        month_aliases = {
+            "jan": "january",
+            "feb": "february",
+            "mar": "march",
+            "apr": "april",
+            "jun": "june",
+            "jul": "july",
+            "aug": "august",
+            "sep": "september",
+            "sept": "september",
+            "oct": "october",
+            "nov": "november",
+            "dec": "december"
+        }
+
+        for short, full in month_aliases.items():
+            normalized = re.sub(
+                rf"\b{short}\b\.?",
+                full,
+                normalized
+            )
+
+        # Remove ordinal suffixes.
+        normalized = re.sub(
+            r"\b(\d{1,2})(st|nd|rd|th)\b",
+            r"\1",
+            normalized
+        )
+
+
         normalized = normalized.rstrip(".").strip()
 
         reference_date = self.get_reference_date(
