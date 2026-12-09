@@ -16,6 +16,11 @@ class RuleBasedEntityExtractor:
     # 1. DATE PATTERNS
 
     DATE_PATTERNS = [
+        # Day followed by abbreviated month name
+        r"\b\d{1,2}(?:st|nd|rd|th)?\s+(?:jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec)\b\.?(?:\s+\d{4})?\b",
+
+        # Abbreviated month followed by day
+        r"\b(?:jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec)\b\.?\s+\d{1,2}(?:st|nd|rd|th)?\b(?:\s+\d{4})?",
 
         # Relative dates
         r"\b(?:day after tomorrow|tomorrow|today|yesterday)\b",
